@@ -57,8 +57,8 @@ running → keep what the model sometimes solves → re-select as the model impr
 - *DAPO*: if every rollout in a group gets the same reward, the GRPO advantage is zero;
   as the model improves, more prompts become all-correct; **dynamic sampling** keeps
   sampling until the batch is full of mixed-reward prompts.
-- *LEGO-RL* (2026): validity checks 36,884 → 21,681 tasks; ~2.5% of inspected verifiers
-  wrongly accept/reject the reference patch; difficulty screen keeps tasks solved 1–3 of 4
+- *LEGO-RL* (2026): validity checks 36,884 → 21,681 tasks; ~2.5% of inspected tasks had
+  verifiers that "wrongly apply the reference patch" (slide wording, unclear); difficulty screen keeps tasks solved 1–3 of 4
   → 2,699. Unscreened pool: 72.7% never solved, 13.4% always solved. Zero-variation groups
   rise 44.7% → 51.4% during training: the pool goes stale.
 - *WebRL*: self-evolving curriculum from failed attempts + outcome reward model;
