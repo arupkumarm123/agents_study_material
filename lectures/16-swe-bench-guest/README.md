@@ -5,7 +5,7 @@
 | Date | Mon Nov 16, 2026 |
 | Speakers | Carlos E. Jimenez and Alexander Wettig (both Princeton PhDs, SWE-bench co-authors); hosted by John Yang |
 | Slides | none published |
-| Video | [youtu.be/heiGKFgvJvk](https://youtu.be/heiGKFgvJvk) (YouTube numbering is one lower than the course site) |
+| Video | [youtu.be/heiGKFgvJvk](https://youtu.be/heiGKFgvJvk) (guest lectures are not numbered in the YouTube series) |
 | Readings | Jimenez et al., *SWE-bench: Can Language Models Resolve Real-World GitHub Issues?* (2310.06770) |
 
 > **Source note.** No slides; these notes come from the full auto-captions (`[mm]` =

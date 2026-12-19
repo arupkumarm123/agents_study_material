@@ -42,9 +42,10 @@ Lecture 20 (demo day) has no materials.
 - **Sources:** course slides (PDF text) and the YouTube auto-captions of each lecture.
   Raw transcripts are **not** included (copyright); notes paraphrase and cite `[mm]`.
   Auto-captions garble names and numbers; where that matters, the notes say so.
-- **Numbering:** YouTube titles number lectures one lower than the course site from
-  lecture 12 on (e.g. "Lecture 14" on YouTube is course lecture 17). Folders follow the
-  course site.
+- **Numbering:** YouTube titles don't match the course site. The YouTube series skips
+  guest and fireside sessions, so the gap grows from one (course 11 = YouTube "Lecture
+  10") to three (course 19 = YouTube "Lecture 16"). Folders follow the course site; each
+  README notes the YouTube number.
 - **Labels:** text marked *(my analysis)* is commentary, not what the lecturer said.
   Each README has a **Source note** listing readings the lecture didn't cover, mismatches
   between slides and what was said aloud, and claims I could not verify (several 2026
