@@ -37,6 +37,9 @@ Each lecture folder has:
 
 Lecture 20 (demo day) has no materials.
 
+**Podcast:** a ~10-minute two-host audio episode per lecture (concepts, challenges,
+research, with a sceptic's critique) is in [`podcasts/`](podcasts/README.md).
+
 ## How these were made, and what to trust
 
 - **Sources:** course slides (PDF text) and the YouTube auto-captions of each lecture.
