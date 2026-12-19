@@ -8,7 +8,7 @@ https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
 usage: python render_podcast.py MODEL_DIR OUT_DIR script.md [script.md ...]
 
 Speaking speed is set per episode from its word count so each lands near
-TARGET_MIN minutes (Kokoro speaks ~146 words/min at speed 1.0).
+TARGET_MIN minutes (Kokoro speaks ~140 words/min including pauses at speed 1.0).
 """
 import os, re, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
@@ -16,7 +16,7 @@ from kokoro_onnx import Kokoro
 
 VOICES = {"MAYA": "af_heart", "SAM": "am_michael"}
 LINE = re.compile(r"^(MAYA|SAM):\s*(.+)$")
-TARGET_MIN, WPM_AT_1 = 10.0, 146.0
+TARGET_MIN, WPM_AT_1 = 10.0, 140.0
 
 def turns(path):
     for raw in open(path, encoding="utf-8"):
